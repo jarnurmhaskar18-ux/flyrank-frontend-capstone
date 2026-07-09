@@ -1,5 +1,9 @@
 # FlyRank Frontend Engineering Internship Capstone
 
+## Project Status
+
+🚧 This repository is currently being developed as part of the FlyRank Frontend Engineering Internship. New features and project updates will be added throughout the internship.
+
 > **What it is:** This repository contains my capstone project for the FlyRank Frontend Engineering Internship. The project will be a modern, responsive frontend web application built while completing the internship tasks and learning industry-standard frontend development practices.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
